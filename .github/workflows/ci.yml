@@ -11,7 +11,7 @@ permissions:
 
 env:
   # renovate: datasource=git-refs-master packageName=https://github.com/neovim/neovim
-  NEOVIM_NIGHTLY_COMMIT: 851212006c86d22273e83c887e656c32b72ad741
+  NEOVIM_NIGHTLY_COMMIT: 5f9ac12fc2648fd38bd843e7ea34007c783dcaa6
 
 jobs:
   # Build the pinned Neovim nightly once (cached by commit) and publish it as an
